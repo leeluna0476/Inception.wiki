@@ -25,7 +25,7 @@ Docker Desktop은 경량의 리눅스 가상머신을 구동하여 컨테이너�
 ---
 # Bibliography
 - [하이퍼바이저란 무엇인가요? - AWS](https://aws.amazon.com/ko/what-is/hypervisor/#:~:text=%ED%95%98%EC%9D%B4%ED%8D%BC%EB%B0%94%EC%9D%B4%EC%A0%80%EB%8A%94%20%EB%8B%A8%EC%9D%BC%20%EB%AC%BC%EB%A6%AC%EC%A0%81,%EA%B0%80%EC%83%81%20%EB%A8%B8%EC%8B%A0%EC%97%90%20%ED%95%A0%EB%8B%B9%ED%95%A9%EB%8B%88%EB%8B%A4)
-- [Why does Docker Desktop for Linux run a VM](https://docs.docker.com/desktop/troubleshoot-and-support/faqs/linuxfaqs/#why-does-docker-desktop-for-linux-run-a-vm)
-- [Install Docker Engine](https://docs.docker.com/engine/install/)
-- [Docker Desktop](https://docs.docker.com/desktop/)
-- [Virtual Machine Manager](https://docs.docker.com/desktop/features/vmm/?utm_source=chatgpt.com)
+- [Why does Docker Desktop for Linux run a VM - Docker Docs](https://docs.docker.com/desktop/troubleshoot-and-support/faqs/linuxfaqs/#why-does-docker-desktop-for-linux-run-a-vm)
+- [Install Docker Engine - Docker Docs](https://docs.docker.com/engine/install/)
+- [Docker Desktop - Docker Docs](https://docs.docker.com/desktop/)
+- [Virtual Machine Manager - Docker Docs](https://docs.docker.com/desktop/features/vmm/?utm_source=chatgpt.com)
