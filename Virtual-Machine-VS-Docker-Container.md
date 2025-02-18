@@ -25,6 +25,8 @@ Docker Desktop은 하이퍼바이저로 경량의 리눅스 가상머신을 구�
 
 가상머신 위에서 컨테이너를 실행한다는 것은, 각 컨테이너마다 커널을 가진다는 뜻이 아니다. 이런 경우 일반 가상머신과 컨테이너는 크게 다를 바가 없어진다. 각 컨테이너는 하나의 가상머신의 커널을 공유한다. 호스트 커널과 컨테이너 사이에 하나의 커널 레이어가 더 있는 것이다.
 
+![image](https://github.com/user-attachments/assets/ffa25de2-e60b-4d45-b660-3438ea079fc1)
+
 ---
 # Bibliography
 - [하이퍼바이저란 무엇인가요? - AWS](https://aws.amazon.com/ko/what-is/hypervisor/#:~:text=%ED%95%98%EC%9D%B4%ED%8D%BC%EB%B0%94%EC%9D%B4%EC%A0%80%EB%8A%94%20%EB%8B%A8%EC%9D%BC%20%EB%AC%BC%EB%A6%AC%EC%A0%81,%EA%B0%80%EC%83%81%20%EB%A8%B8%EC%8B%A0%EC%97%90%20%ED%95%A0%EB%8B%B9%ED%95%A9%EB%8B%88%EB%8B%A4)
