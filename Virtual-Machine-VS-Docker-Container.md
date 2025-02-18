@@ -27,6 +27,8 @@ Docker Desktop은 하이퍼바이저로 경량의 리눅스 가상머신을 구�
 
 ![image](https://github.com/user-attachments/assets/ffa25de2-e60b-4d45-b660-3438ea079fc1)
 
+(사진 출처: AWS)
+
 ---
 # Bibliography
 - [하이퍼바이저란 무엇인가요? - AWS](https://aws.amazon.com/ko/what-is/hypervisor/#:~:text=%ED%95%98%EC%9D%B4%ED%8D%BC%EB%B0%94%EC%9D%B4%EC%A0%80%EB%8A%94%20%EB%8B%A8%EC%9D%BC%20%EB%AC%BC%EB%A6%AC%EC%A0%81,%EA%B0%80%EC%83%81%20%EB%A8%B8%EC%8B%A0%EC%97%90%20%ED%95%A0%EB%8B%B9%ED%95%A9%EB%8B%88%EB%8B%A4)
